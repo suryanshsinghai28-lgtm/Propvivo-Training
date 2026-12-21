@@ -1,0 +1,16 @@
+C:\Users\student\source\repos\day4\bin\Debug\net11.0\day4.exe
+C:\Users\student\source\repos\day4\bin\Debug\net11.0\day4.deps.json
+C:\Users\student\source\repos\day4\bin\Debug\net11.0\day4.runtimeconfig.json
+C:\Users\student\source\repos\day4\bin\Debug\net11.0\day4.runtimeconfig.dev.json
+C:\Users\student\source\repos\day4\bin\Debug\net11.0\day4.dll
+C:\Users\student\source\repos\day4\bin\Debug\net11.0\day4.pdb
+C:\Users\student\source\repos\day4\obj\Debug\net11.0\day4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\source\repos\day4\obj\Debug\net11.0\day4.AssemblyInfoInputs.cache
+C:\Users\student\source\repos\day4\obj\Debug\net11.0\day4.AssemblyInfo.cs
+C:\Users\student\source\repos\day4\obj\Debug\net11.0\day4.csproj.CoreCompileInputs.cache
+C:\Users\student\source\repos\day4\obj\Debug\net11.0\day4.dll
+C:\Users\student\source\repos\day4\obj\Debug\net11.0\refint\day4.dll
+C:\Users\student\source\repos\day4\obj\Debug\net11.0\day4.pdb
+C:\Users\student\source\repos\day4\obj\Debug\net11.0\day4.genruntimeconfig.cache
+C:\Users\student\source\repos\day4\obj\Debug\net11.0\ref\day4.dll
+C:\Users\student\source\repos\day4\obj\Debug\net11.0\day4.csproj.Up2Date
